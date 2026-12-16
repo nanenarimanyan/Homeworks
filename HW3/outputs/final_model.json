@@ -1,0 +1,37 @@
+{
+  "distribution": "Log-normal",
+  "predictor_columns": [
+    "age",
+    "address",
+    "marital_married",
+    "voice_yes",
+    "internet_yes",
+    "custcat_e_service",
+    "custcat_plus",
+    "custcat_total"
+  ],
+  "retained_features": [
+    "age",
+    "address",
+    "marital",
+    "voice",
+    "internet",
+    "custcat"
+  ],
+  "parameters": {
+    "mu_": {
+      "address": 0.0428233133778159,
+      "age": 0.0368262249699556,
+      "custcat_e_service": 1.0258254695895987,
+      "custcat_plus": 0.8225068490268453,
+      "custcat_total": 1.0132638705293833,
+      "internet_yes": -0.8405429191926097,
+      "marital_married": 0.4473217699769684,
+      "voice_yes": -0.4634992961137075,
+      "Intercept": 2.0875707290679104
+    },
+    "sigma_": {
+      "Intercept": 0.2830318167038231
+    }
+  }
+}

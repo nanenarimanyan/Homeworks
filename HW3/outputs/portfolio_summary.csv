@@ -1,0 +1,11 @@
+,value
+active,726.0
+churned,274.0
+mean_active_CLV,1498.9958259543941
+total_active_CLV,1088270.9696428902
+expected_active_churns_12m,71.01481018689289
+at_risk,47.0
+target_expected_churns,15.04721914222761
+target_total_CLV,30911.600627323387
+budget,311.9011612658866
+incremental_value,207.28159689692163

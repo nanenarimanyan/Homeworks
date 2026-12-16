@@ -1,0 +1,7 @@
+,value
+distribution,Log-normal
+retained_features,"age, address, marital, voice, internet, custcat"
+log_likelihood,-1462.100331411657
+AIC,2944.200662823314
+BIC,2993.278215613135
+C_index,0.7810129436460174
